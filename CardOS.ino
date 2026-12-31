@@ -11,7 +11,7 @@
 #define TZ_RULE "EST5EDT,M3.2.0,M11.1.0"  // US Eastern; change for your zone
 const int COLS = 39, ROWS = 10, LH = 12, TOP = 15, MAXFILE = 8000;
 
-M5Canvas cv(&M5Cardputer.Display);
+M5Canvas cv(&M5.Display);
 Preferences prefs;
 bool sdOk = false;
 int bright = 115, vol = 80;
