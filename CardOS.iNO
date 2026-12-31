@@ -1,3 +1,5 @@
+// CardOS: a small OS-like shell for the M5Stack Cardputer ADV
+// Board: M5Cardputer. Libraries: M5Cardputer (1.1.0+), M5Unified, M5GFX
 #include <M5Cardputer.h>
 #include <SPI.h>
 #include <SD.h>
